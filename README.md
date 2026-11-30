@@ -1,2 +1,2 @@
 # CSCE_411_Final_Project
-title
+This project focuses on developing a Python-based tool to automatically detect violations of uniqueness constraints in ORM datasets. The tool will compare two validation methods: exact matching and normalized matching, which accounts for differences in capitalization and whitespace. The goal is to evaluate how effectively each method identifies duplicate values and invalid combinations across different datasets.
