@@ -1,0 +1,19 @@
+{
+  "name": "Generated enrollment model, 1000 rows / 100% noise",
+  "data_file": "enrollments_1000_noise_100.csv",
+  "constraints": [
+    {
+      "name": "Unique record ID",
+      "columns": [
+        "RecordID"
+      ]
+    },
+    {
+      "name": "One record per student-course pair",
+      "columns": [
+        "StudentID",
+        "CourseID"
+      ]
+    }
+  ]
+}

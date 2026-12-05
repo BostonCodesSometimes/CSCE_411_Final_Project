@@ -5,19 +5,22 @@ This project checks whether proposed ORM uniqueness constraints are satisfied by
 ## Run
 
 Requires Python 3.9+; no third-party packages.
-
 ```bash
-python validator.py model.json
+python -m src.validator model.json
 ```
 
 Save results for a report:
-
 ```bash
-python validator.py model.json --csv-output results/summary.csv
+python -m src.benchmark --save-data
+```
+
+Generate Matplotlib figures of the results:
+```bash
+python -m pip install matplotlib
+python -m src.make_figures
 ```
 
 Run automated tests:
-
 ```bash
 python -m unittest discover -s tests -v
 ```

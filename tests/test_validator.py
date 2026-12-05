@@ -1,5 +1,5 @@
 import unittest
-from validator import find_duplicates, validate
+from src.validator import find_duplicates, validate
 
 class ValidatorTests(unittest.TestCase):
     def setUp(self):
