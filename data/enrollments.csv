@@ -1,0 +1,7 @@
+RecordID,StudentID,CourseID,Grade
+1,101,CSCE411,A
+2,102,CSCE411,B
+3,101,CSCE411,C
+4,103,CSCE423,A
+5,101, csce411 ,D
+6,104, csce423 ,B

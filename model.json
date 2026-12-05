@@ -1,0 +1,9 @@
+{
+  "name": "Student Course Enrollment ORM Model",
+  "data_file": "data/enrollments.csv",
+  "constraints": [
+    {"name": "Unique record ID", "columns": ["RecordID"]},
+    {"name": "One record per student-course pair", "columns": ["StudentID", "CourseID"]},
+    {"name": "Unique course ID", "columns": ["CourseID"]}
+  ]
+}

@@ -1,0 +1,7 @@
+method,constraint,valid,duplicate_count,elapsed_ms
+exact,Unique record ID,True,0,0.030
+exact,One record per student-course pair,False,1,0.030
+exact,Unique course ID,False,2,0.030
+normalized,Unique record ID,True,0,0.026
+normalized,One record per student-course pair,False,2,0.026
+normalized,Unique course ID,False,4,0.026
